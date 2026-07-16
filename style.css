@@ -1,0 +1,134 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #121212;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    padding: 30px;
+}
+
+.container{
+    max-width: 1400px;
+    margin: auto;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.card{
+    background: #1e1e1e;
+    color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+    text-align: center;
+}
+
+h1, h2{
+    color: white;
+}
+
+input{
+    width: 70%;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+button{
+    background: transparent;
+    color: #1e90ff;
+    border: 2px solid #1e90ff;
+    padding: 12px 25px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button{
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+}
+
+#weatherResult,
+#movieResult{
+    margin-top: 20px;
+}
+
+#movieResult img{
+    width: 250px;
+    border-radius: 10px;
+    padding: 5px;
+    background: linear-gradient(45deg, red, orange, yellow);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+#weatherResult p,
+#movieResult p{
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+@media(max-width:768px){
+
+    input{
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    button{
+        width: 100%;
+    }
+
+    #movieResult img{
+        width: 100%;
+        max-width: 250px;
+    }
+}
+
+@media(max-width:768px){
+
+    .container{
+        flex-direction: column;
+    }
+
+    .card{
+        width: 100%;
+    }
+
+    input{
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    button{
+        width: 100%;
+    }
+}
+
+.weather-icon{
+    font-size: 80px;
+    color: #4da6ff;
+    margin: 15px 0;
+}
+
+.weather-card h2{
+    margin-bottom: 15px;
+}
+
+.weather-card p{
+    margin: 12px 0;
+    font-size: 18px;
+}
+
+.weather-card i{
+    color: #007bff;
+    margin-right: 8px;
+}
